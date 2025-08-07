@@ -1,0 +1,12 @@
+{
+  "name": "cs3372-get-accumulator-updates",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.540.0"
+  }
+}

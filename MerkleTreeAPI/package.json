@@ -1,0 +1,9 @@
+{
+  "name": "sorted-merkle-tree-lambda",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.550.0"
+  }
+}
